@@ -622,3 +622,45 @@ header {
     font-size: 14px;
     margin: 20px;
 }
+/* FOOTER */
+
+.footer {
+    background-color: #8f3157;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer h2 {
+    color: white;
+    font-size: 25px;
+}
+
+.footer p {
+    color: #ffe4ec;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #ffc1d6;
+}
+
+.footer .copyright {
+    font-size: 12px;
+    margin-top: 25px;
+}
