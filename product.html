@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | ÉLORA SKIN</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">ÉLORA SKIN.</h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html" class="active">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="shop-heading">
+        <p>THE ÉLORA COLLECTION</p>
+        <h1>Find Your Everyday Glow ♡</h1>
+        <span>Discover your new skincare essentials.</span>
+    </section>
+
+    <section class="shop-products">
+
+        <div class="product-card">
+            <div class="product-image cleanser">
+                <span>01</span>
+            </div>
+            <h3>Cloud Cleanser</h3>
+            <p>Gentle everyday cleansing.</p>
+            <h4>₦12,000</h4>
+            <button onclick="showProduct('Cloud Cleanser', '₦12,000')">
+              View Product
+            </button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image serum">
+                <span>02</span>
+            </div>
+            <h3>Dew Drop Serum</h3>
+            <p>A little boost of hydration.</p>
+            <h4>₦15,000</h4>
+           <button onclick="showProduct('Dew Drop Serum', '₦15,000')">
+              View Product
+           </button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image moisturizer">
+                <span>03</span>
+            </div>
+            <h3>Pink Veil Moisturizer</h3>
+            <p>Soft and lasting moisture.</p>
+            <h4>₦13,500</h4>
+           <button onclick="showProduct('Pink Veil Moisturizer', '₦13,500')">
+            </button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image sunscreen">
+                <span>04</span>
+            </div>
+            <h3>Sun Kiss SPF</h3>
+            <p>Everyday sun protection.</p>
+            <h4>₦18,000</h4>
+            <button onclick="showProduct('Sun Kiss SPF', '₦18,000')">
+              View Product
+            </button>
+        </div>
+
+    </section>
+
+<button id="backToTop">↑ Back to Top</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>

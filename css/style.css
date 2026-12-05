@@ -1,0 +1,624 @@
+
+/* OUR ELORA SKIN WEBSITE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff0f5;
+    font-family: Arial, sans-serif;
+    color: #5c3045;
+}
+
+/* MAIN HEADING */
+
+h1 {
+    color: #e75480;
+    font-size: 45px;
+    text-align: center;
+    margin-top: 100px;
+}
+
+/* PARAGRAPH */
+
+p {
+    color: #b04b72;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #ffffff;
+    padding: 20px 40px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #e75480;
+    font-size: 25px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #5c3045;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #e75480;
+}
+.nav-links a.active {
+    color: #e75480;
+    font-weight: bold;
+}
+    
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    min-height: 500px;
+    background: linear-gradient(
+        135deg,
+        #ffe4ec,
+        #ffc1d6,
+        #fff0f5
+    );
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.welcome {
+    color: #e75480;
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero-text h1 {
+    color: #8f3157;
+    font-size: 55px;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.description {
+    color: #70465a;
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.shop-button {
+    display: inline-block;
+    background-color: #e75480;
+    color: white;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    margin-top: 25px;
+}
+
+.shop-button:hover {
+    background-color: #bd3565;
+}
+
+/* DECORATIVE PRODUCT AREA */
+
+.hero-image {
+    width: 330px;
+    height: 330px;
+    background-color: #ffd1e0;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pink-circle {
+    width: 190px;
+    height: 240px;
+    background: linear-gradient(
+        135deg,
+        #fff0f5,
+        #e98bad
+    );
+    border-radius: 45px 45px 25px 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 15px 30px #c76c8d55;
+}
+
+.pink-circle span {
+    font-size: 70px;
+    color: white;
+    font-family: Georgia, serif;
+}
+
+.hero-image p {
+    font-size: 13px;
+    color: #8f3157;
+}
+
+/* BENEFITS SECTION */
+
+.benefits {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 15px;
+    background-color: white;
+    color: #e75480;
+    font-size: 16px;
+}
+
+/* FEATURED PRODUCTS */
+
+.featured-products {
+    padding: 70px 8%;
+    background-color: #fff8fb;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading p {
+    color: #e75480;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.section-heading h2 {
+    color: #8f3157;
+    font-size: 32px;
+    margin-top: 15px;
+}
+
+.section-heading span {
+    color: #9b667d;
+    display: block;
+    margin-top: 12px;
+}
+
+/* PRODUCT GRID */
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 18px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px #e8b7c855;
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-image {
+    height: 200px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.cleanser {
+    background-color: #ffe0eb;
+}
+
+.serum {
+    background-color: #f9d1df;
+}
+
+.moisturizer {
+    background-color: #fce9ef;
+}
+
+.sunscreen {
+    background-color: #f6d6e4;
+}
+
+.product-image span {
+    font-size: 55px;
+    color: #d65c89;
+    font-family: Georgia, serif;
+}
+
+.product-card h3 {
+    color: #8f3157;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    font-size: 13px;
+    color: #997185;
+}
+
+.product-card h4 {
+    color: #e75480;
+    margin: 15px 0;
+}
+
+.product-card button {
+    background-color: #e75480;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media screen and (max-width: 900px) {
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        width: 260px;
+        height: 260px;
+    }
+
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 20px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+        gap: 35px;
+    }
+
+    .hero-text h1 {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .description {
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .hero-image {
+        width: 240px;
+        height: 240px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+}
+
+/* ABOUT PAGE */
+
+.about-hero {
+    background: linear-gradient(135deg, #ffe4ec, #ffc1d6);
+    text-align: center;
+    padding: 90px 15%;
+}
+
+.about-label {
+    color: #e75480;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.about-hero h1 {
+    color: #8f3157;
+    font-size: 45px;
+    margin-top: 20px;
+}
+
+.about-hero p {
+    color: #70465a;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+.our-story {
+    padding: 80px 12%;
+    background-color: white;
+    text-align: center;
+}
+
+.story-text h2 {
+    color: #e75480;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.story-text p {
+    color: #70465a;
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 750px;
+    margin: auto;
+}
+
+.mission-vision {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 10%;
+    background-color: #fff0f5;
+}
+
+.mission-card {
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    flex: 1;
+}
+
+.mission-card h2 {
+    color: #e75480;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: #70465a;
+    line-height: 1.7;
+}
+
+.about-ending {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ffd6e4;
+}
+
+.about-ending h2 {
+    color: #8f3157;
+    font-size: 28px;
+}
+
+.about-ending p {
+    color: #70465a;
+    margin-top: 15px;
+}
+
+/* ABOUT PAGE MOBILE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    .about-hero {
+        padding: 60px 20px;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .mission-vision {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+}
+
+.shop-heading {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #ffe4ec, #ffc1d6);
+}
+
+.shop-heading p {
+    color: #e75480;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.shop-heading h1 {
+    color: #8f3157;
+    font-size: 40px;
+    margin-top: 15px;
+}
+
+.shop-heading span {
+    display: block;
+    color: #70465a;
+    margin-top: 15px;
+}
+
+.shop-products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 60px 8%;
+    background-color: #fff8fb;
+}
+
+@media screen and (max-width: 900px) {
+    .shop-products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .shop-products {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-heading h1 {
+        font-size: 30px;
+    }
+}
+
+.contact-heading {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #ffe4ec, #ffc1d6);
+}
+
+.contact-heading p {
+    color: #e75480;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.contact-heading h1 {
+    color: #8f3157;
+    font-size: 40px;
+    margin-top: 15px;
+}
+
+.contact-heading span {
+    display: block;
+    color: #70465a;
+    margin-top: 15px;
+}
+
+.contact-section {
+    display: flex;
+    gap: 50px;
+    padding: 70px 10%;
+    background-color: #fff8fb;
+}
+
+.contact-info,
+.contact-form {
+    flex: 1;
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: #8f3157;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: #70465a;
+    text-align: left;
+    font-size: 16px;
+    margin: 20px 0;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form label {
+    color: #70465a;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 13px;
+    border: 1px solid #f0b5ca;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: #e75480;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 600px) {
+    .contact-section {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .contact-heading h1 {
+        font-size: 30px;
+    }
+}
+
+#backToTop {
+    background-color: #e75480;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 20px;
+}
